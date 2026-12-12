@@ -1,5 +1,9 @@
 # Laravel Go Webhooks
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-webhooks?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-webhooks/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-webhooks/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-webhooks/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-webhooks?style=flat-square)](LICENSE.md)
+
 Outgoing webhooks for a [Laravel for Go](https://go.laravel.com) app: endpoints stored in a `webhooks` table, each listening to `created`, `updated` and `deleted` events of one model or of every model, HMAC-signed JSON calls on the queue with retries, and a delivery log.
 
 Go take on [jeffersongoncalves/laravel-webhooks](https://github.com/jeffersongoncalves/laravel-webhooks). Its own signed delivery replaces spatie/laravel-webhook-server and keeps its `Signature` header. The tables are the PHP package's. Go has no model events, so the app calls `Dispatch` after it creates, updates or deletes a model.
